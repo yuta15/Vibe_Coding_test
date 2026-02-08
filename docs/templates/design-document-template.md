@@ -96,3 +96,4 @@ related_prs:
 - ADRリンク
 - 図表
 - 用語集
+- バージョン別設計は `../version-diffs/README.md` を参照（設計本文には差分詳細を書かない）

@@ -27,7 +27,7 @@ related_prs:
 > 必須理由: 実装・レビューの判断基準を先に明示し、設計の正当性を担保する。
 - 機能要件: 機能追加時に既存機能へ波及しにくい構造を維持する。
 - 非機能要件: 保守性、テスト容易性、実装差し替え容易性を確保する。
-- 制約条件: 依存方向は `router -> service -> repository` の一方向に固定する。
+- 制約条件: 依存方向は `router -> service -> repository` の一方向に固定し、MVPでは共有Todoを扱わない。
 
 ## 3. 設計方針（必須）
 > 必須理由: 実装詳細より上位の意思決定を残し、拡張時のブレを防ぐ。
@@ -47,6 +47,7 @@ backend/app/
   db/             # ORM model / session
   core/           # config / exception / logging
 ```
+- 実行基盤はコンテナを前提とし、アプリ配布単位はコンテナイメージに統一する。
 - レイヤをまたぐ直接参照を禁止する（例: routerからdb model直接操作）。
 - DTO（`schemas`）とORM（`db`）を分離し、契約変更影響を局所化する。
 
@@ -89,6 +90,10 @@ backend/app/
 | 日付 | 変更者 | 変更内容 | 関連Issue/PR |
 | --- | --- | --- | --- |
 | 2026-02-08 | codex | 標準命名へリネーム、共通テンプレート形式へ再構成 | <to-be-filled> |
+| 2026-02-08 | codex | 意思決定反映（MVP共有非対象、Container前提） | <to-be-filled> |
+| 2026-02-08 | codex | バージョン差分セクション追加 | <to-be-filled> |
+| 2026-02-08 | codex | バージョン差分を `../version-diffs/` へ集約 | <to-be-filled> |
 
 ## 13. 補足（任意）
 - 旧ファイル名: `architecture.md`
+- バージョン差分は `../version-diffs/README.md` を参照する。

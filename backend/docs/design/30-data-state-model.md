@@ -81,6 +81,9 @@ related_prs:
 | 日付 | 変更者 | 変更内容 | 関連Issue/PR |
 | --- | --- | --- | --- |
 | 2026-02-08 | codex | 標準命名へリネーム、共通テンプレート形式へ再構成 | <to-be-filled> |
+| 2026-02-08 | codex | バージョン差分セクション追加 | <to-be-filled> |
+| 2026-02-08 | codex | バージョン差分を `../version-diffs/` へ集約 | <to-be-filled> |
 
 ## 13. 補足（任意）
 - 旧ファイル名: `data-model.md`
+- バージョン差分は `../version-diffs/README.md` を参照する。

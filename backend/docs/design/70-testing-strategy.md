@@ -88,6 +88,9 @@ related_prs:
 | 日付 | 変更者 | 変更内容 | 関連Issue/PR |
 | --- | --- | --- | --- |
 | 2026-02-08 | codex | design配下へ移動。内容を基本方針中心へ再編成し、詳細は `docs/tests/` へ分離 | <to-be-filled> |
+| 2026-02-08 | codex | バージョン差分セクション追加 | <to-be-filled> |
+| 2026-02-08 | codex | バージョン差分を `../version-diffs/` へ集約 | <to-be-filled> |
 
 ## 13. 補足（任意）
 - 旧配置: `backend/docs/tests/70-testing-strategy.md`
+- バージョン差分は `../version-diffs/README.md` を参照する。
