@@ -5,7 +5,7 @@
 ## 最初に読む
 設計の全体像とゴールは、まず以下を参照する。
 
-- `docs/design/todo-fastapi-design-overview.md`
+- `docs/design/overview.md`
 
 ## 主要ファイル
 - `main.py`: エントリポイント
@@ -14,7 +14,7 @@
 ## ドキュメント導線
 詳細仕様は overview から辿る。個別詳細を直接編集する場合も、先に overview で位置づけを確認する。
 
-- `docs/design/todo-fastapi-design-overview.md`: 全体ゴールと詳細設計への配線
+- `docs/design/overview.md`: 全体ゴールと詳細設計への配線
 - `docs/design/architecture.md`: アーキテクチャ方針
 - `docs/design/api-contract.md`: API契約
 - `docs/design/data-model.md`: データモデル
